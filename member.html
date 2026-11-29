@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-LS">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14213a">
+  <title>Member dashboard — Naledi Memorial Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="static/member.css">
+</head>
+<body class="member-page">
+  <div class="demo-banner"><span class="demo-dot"></span><span data-member="demoBanner">DEMO · Sample account · Currency: Maloti (M)</span></div>
+  <header class="member-header">
+    <a class="brand" href="index.html" aria-label="Naledi Memorial Care home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 31V9h5l12 14V9h5v22h-5L14 17v14H9Z" fill="currentColor"/></svg></span><span class="brand-name">naledi <span data-member="brandSub">memorial care</span></span></a>
+    <label class="language-control"><span class="sr-only">Language</span><select class="member-language" aria-label="Choose language"><option value="en">English</option><option value="st-LS">Sesotho (Lesotho)</option></select></label>
+    <a href="index.html" class="logout-button" id="member-sign-out"><span data-member="signOut">Sign out</span><span aria-hidden="true">↗</span></a>
+  </header>
+
+  <div class="member-layout">
+    <aside class="member-sidebar">
+      <p class="sidebar-label" data-member="menuLabel">YOUR ACCOUNT</p>
+      <a class="side-link active" href="#overview"><span class="side-index">01</span><span data-member="overviewNav">Overview</span></a>
+      <a class="side-link" href="#cover-details"><span class="side-index">02</span><span data-member="coverNav">My cover</span></a>
+      <a class="side-link" href="#payments"><span class="side-index">03</span><span data-member="paymentsNav">Payments</span></a>
+      <a class="side-link" href="#member-benefits"><span class="side-index">04</span><span data-member="benefitsNav">Member benefits</span></a>
+      <div class="sidebar-help"><span class="help-mark">N</span><p data-member="sideHelp">Need help with your policy?</p><a href="tel:0800000000" data-member="callUs">Call us any time ↗</a></div>
+    </aside>
+
+    <main class="member-main">
+      <section class="member-welcome" id="overview">
+        <div><p class="member-eyebrow"><span></span><span data-member="accountLabel">YOUR NALEDI ACCOUNT</span></p><h1><span data-member="greeting">Good morning,</span><br><em>Member.</em></h1><p class="welcome-caption" data-member="welcomeCaption">Your family’s cover and next payment, at a glance.</p></div>
+        <div class="account-status"><span class="status-check">✓</span><div><small data-member="statusLabel">POLICY STATUS</small><strong data-member="statusActive">Active</strong></div></div>
+      </section>
+
+      <div class="account-number"><span data-member="policyLabel">POLICY NUMBER</span><strong>NMC 123456</strong><span data-member="demoAccount">Sample account</span></div>
+
+      <section class="summary-grid" aria-label="Policy summary">
+        <article class="summary-card summary-plan"><span class="summary-label" data-member="planLabel">YOUR PLAN</span><strong data-member="planName">Family Care</strong><span data-member="planDetail">You + 3 family members</span></article>
+        <article class="summary-card"><span class="summary-label" data-member="monthlyLabel">MONTHLY PREMIUM</span><strong>M 245<span class="summary-unit" data-member="perMonth">/ month</span></strong><span class="summary-detail" data-member="debitOrder">Paid by debit order</span></article>
+        <article class="summary-card"><span class="summary-label" data-member="nextDueLabel">NEXT PAYMENT</span><strong>M 245</strong><span class="summary-detail" data-member="nextDueDate">Due 01 December 2026</span></article>
+      </section>
+
+      <section class="dashboard-section cover-panel" id="cover-details">
+        <div class="dashboard-heading"><div><p class="section-kicker" data-member="coverKicker">YOUR COVER</p><h2 data-member="coveredTitle">The people you protect.</h2></div><span class="member-count" data-member="memberCount">4 people covered</span></div>
+        <div class="covered-list">
+          <div class="covered-row"><span class="person-initial">Y</span><span class="covered-name"><strong data-member="mainMemberName">You</strong><small data-member="mainMember">Main member</small></span><span class="covered-tag" data-member="coveredTag">Covered</span></div>
+          <div class="covered-row"><span class="person-initial initial-lilac">S</span><span class="covered-name"><strong data-member="spouseName">Spouse</strong><small data-member="spouse">Spouse</small></span><span class="covered-tag" data-member="coveredTag2">Covered</span></div>
+          <div class="covered-row"><span class="person-initial initial-lime">C</span><span class="covered-name"><strong data-member="childName">Child</strong><small data-member="child">Child</small></span><span class="covered-tag" data-member="coveredTag3">Covered</span></div>
+          <div class="covered-row"><span class="person-initial initial-peach">C</span><span class="covered-name"><strong data-member="childName">Child</strong><small data-member="child">Child</small></span><span class="covered-tag" data-member="coveredTag4">Covered</span></div>
+        </div>
+        <p class="panel-note" data-member="coverNote">Want to update who’s covered? <a href="tel:0800000000" data-member="contactUs">Contact our team</a>.</p>
+      </section>
+
+      <section class="dashboard-section payments-panel" id="payments">
+        <div class="dashboard-heading"><div><p class="section-kicker" data-member="paymentsKicker">PAYMENTS</p><h2 data-member="paymentTitle">You’re all caught up.</h2></div><span class="payment-status"><i></i><span data-member="paidUp">Paid up</span></span></div>
+        <div class="payment-detail-grid">
+          <div class="next-payment-box"><span data-member="nextPremium">NEXT PREMIUM</span><strong>M 245.00</strong><span data-member="dueIn">Due 01 December 2026</span><a href="#payment-methods" class="simple-link"><span data-member="howToPay">How to make a payment</span> <span>↓</span></a></div>
+          <div class="history-box"><h3 data-member="recentPayments">Recent payments</h3><div class="history-row"><span data-member="dateNov">01 November 2026</span><strong>M 245.00</strong><span class="history-paid" data-member="successful">Successful</span></div><div class="history-row"><span data-member="dateOct">01 October 2026</span><strong>M 245.00</strong><span class="history-paid" data-member="successful2">Successful</span></div></div>
+        </div>
+        <div class="payment-methods" id="payment-methods"><h3 data-member="waysToPay">Ways to pay</h3><div class="payment-tabs" role="tablist"><button class="payment-tab active" type="button" role="tab" aria-selected="true" data-method="debit" data-member="debitTab">Debit order</button><button class="payment-tab" type="button" role="tab" aria-selected="false" data-method="eft" data-member="eftTab">EFT payment</button></div><div class="payment-instructions" id="payment-instructions" aria-live="polite"><strong data-member="debitTitle">Your debit order is active.</strong><p data-member="debitText">Your monthly premium is collected automatically on the 1st. Keep enough funds available in your account.</p></div></div>
+      </section>
+
+      <section class="benefit-panel" id="member-benefits"><div><p class="section-kicker" data-member="memberOffer">A THANK-YOU FOR BEING WITH US</p><h2 data-member="benefitTitle">Good things for<br>your whole family.</h2><p data-member="benefitText">Ask our team about this month’s member offers and the extra ways we can support you.</p><a href="tel:0800000000" class="benefit-link"><span data-member="benefitCta">Ask about your benefits</span> <span>↗</span></a></div><div class="benefit-shape" aria-hidden="true"><span>N</span></div></section>
+
+      <footer class="member-footer"><span data-member="footerCare">Here for you, whenever you need us.</span><a href="mailto:hello@naledi.co.za">hello@naledi.co.za</a><span>© 2026 Naledi Memorial Care</span></footer>
+    </main>
+  </div>
+  <script src="static/member.js"></script>
+</body>
+</html>
