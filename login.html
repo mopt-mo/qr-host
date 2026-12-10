@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en-LS">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a32">
+  <title>Member login — Naledi Funeral Planners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="static/login.css">
+</head>
+<body class="login-page">
+  <div class="login-top"><a class="brand" href="index.html" aria-label="Naledi Funeral Planners"><img class="brand-logo" src="static/logo-naledi.jpg" alt="Naledi Funeral Planners"></a><div class="login-top-actions"><button class="language-toggle" type="button" data-language-toggle>Sesotho</button><a class="login-back" href="tel:80040410" data-en="Need help? 800 40 410" data-st="U hloka thuso? 800 40 410">Need help? 800 40 410</a></div></div>
+  <main class="login-main">
+    <section class="login-card" aria-labelledby="login-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span> <span data-en="MEMBER ACCESS" data-st="HO KENA HA SETHO">MEMBER ACCESS</span></p>
+      <h1 id="login-title" data-html data-en="Welcome<br><em>back.</em>" data-st="Rea u amohela<br><em>hape.</em>">Welcome<br><em>back.</em></h1><p class="login-intro" data-en="Sign in to view your burial plan and member benefits." data-st="Kena ho sheba leano la hao la lepato le melemo ea litho.">Sign in to view your burial plan and member benefits.</p>
+      <form id="login-form" class="member-login-form">
+        <label class="field-label" for="policy-number" data-en="Policy number" data-st="Nomoro ea pholisi">Policy number</label>
+        <input id="policy-number" name="policy" placeholder="e.g. NMC 123456" data-placeholder-en="e.g. NMC 123456" data-placeholder-st="Mohlala: NMC 123456" autocomplete="username" required autofocus>
+        <p class="login-message" id="login-message" data-login-message role="status" data-en="Preview access: use policy number NMC 123456." data-st="Ho kena ponong ena, sebelisa nomoro ea pholisi NMC 123456.">Preview access: use policy number NMC 123456.</p>
+        <button class="button button-dark login-submit" type="submit"><span data-en="Continue to my account" data-st="Tsoela pele akhaonteng ea ka">Continue to my account</span><span aria-hidden="true">→</span></button>
+      </form>
+      <p class="login-help"><span data-en="Need help signing in?" data-st="U hloka thuso ea ho kena?">Need help signing in?</span> <a href="tel:80040410" data-en="Call toll free 800 40 410" data-st="Letsetsa mahala ho 800 40 410">Call toll free 800 40 410</a></p>
+    </section>
+    <aside class="login-aside"><span class="aside-kicker" data-en="MOCHOCHONONO BURIAL PLAN" data-st="LEANO LA LEPATO LA MOCHOCHONONO">MOCHOCHONONO BURIAL PLAN</span><p data-html data-en="Your cover,<br><em>close at hand.</em>" data-st="Tšireletso ea hao,<br><em>e haufi.</em>">Your cover,<br><em>close at hand.</em></p><span class="aside-foot" data-en="MEMBER SUPPORT · TOLL FREE 800 40 410" data-st="THUSO EA LITHO · MAHALA 800 40 410">MEMBER SUPPORT · TOLL FREE 800 40 410</span></aside>
+  </main>
+  <footer class="login-footer"><span data-en="© 2026 Naledi Funeral Planners · Mochochonono Burial Plan." data-st="© 2026 Naledi Funeral Planners · Leano la Lepato la Mochochonono.">© 2026 Naledi Funeral Planners · Mochochonono Burial Plan.</span></footer>
+  <script src="static/language.js"></script>
+  <script src="static/login.js"></script>
+</body>
+</html>
