@@ -1,4 +1,12 @@
 (() => {
+  const accordions = Array.from(document.querySelectorAll('[data-member-accordion]'));
+  accordions.forEach(accordion => accordion.addEventListener('toggle', () => {
+    if (!accordion.open) return;
+    accordions.forEach(other => {
+      if (other !== accordion) other.open = false;
+    });
+  }));
+
   const dialog = document.querySelector('#payment-dialog');
   if (!dialog) return;
   const review = dialog.querySelector('[data-payment-review]');
