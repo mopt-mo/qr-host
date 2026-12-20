@@ -25,26 +25,46 @@
         <div><p class="section-kicker" data-en="PAYMENTS" data-st="LITEFELO">PAYMENTS</p><h2 id="payments-title" data-en="Payment options" data-st="Mekhoa ea ho lefa">Payment options</h2></div>
         <span class="payments-premium"><strong>M 130</strong><span data-en="per month" data-st="ka khoeli">per month</span></span>
       </div>
-      <p class="payments-intro" data-en="Choose a method to see how to pay your monthly premium." data-st="Khetha mokhoa ho bona hore na u lefa tefo ea khoeli joang.">Choose a method to see how to pay your monthly premium.</p>
+      <p class="payments-intro" data-en="Choose a method to try a demo payment of your monthly premium." data-st="Khetha mokhoa ho leka tefo ea mohlala ea khoeli.">Choose a method to try a demo payment of your monthly premium.</p>
       <div class="payment-methods">
         <details class="payment-method">
           <summary><span class="payment-method-icon" aria-hidden="true">↻</span><span class="payment-method-copy"><strong data-en="Debit order" data-st="Debit order">Debit order</strong><small data-en="Automatic monthly payment" data-st="Tefo e iketsang khoeli le khoeli">Automatic monthly payment</small></span><span class="payment-arrow" aria-hidden="true">⌄</span></summary>
-          <p data-en="Your premium can be collected automatically from your bank account each month. Contact Naledi to arrange or change your debit order." data-st="Tefo ea hao e ka ntšoa akhaontong ea banka ka bo eona khoeli le khoeli. Ikopanye le Naledi ho hlophisa kapa ho fetola debit order.">Your premium can be collected automatically from your bank account each month. Contact Naledi to arrange or change your debit order.</p>
+          <p data-en="Simulate a payment from your bank account." data-st="Leka tefo e tsoang akhaontong ea banka.">Simulate a payment from your bank account.</p>
+          <button class="payment-start" type="button" data-payment-method="Debit order" data-method-st="Debit order" data-en="Continue with debit order" data-st="Tsoela pele ka debit order">Continue with debit order</button>
         </details>
         <details class="payment-method">
           <summary><span class="payment-method-icon" aria-hidden="true">↗</span><span class="payment-method-copy"><strong data-en="Bank transfer (EFT)" data-st="Phetisetso ea banka (EFT)">Bank transfer (EFT)</strong><small data-en="Pay through your bank" data-st="Lefa ka banka ea hao">Pay through your bank</small></span><span class="payment-arrow" aria-hidden="true">⌄</span></summary>
-          <p data-en="Contact Naledi for bank details before paying. Use NMC 123456 as your payment reference." data-st="Ikopanye le Naledi ho fumana lintlha tsa banka pele u lefa. Sebelisa NMC 123456 e le sesupo sa tefo.">Contact Naledi for bank details before paying. Use NMC 123456 as your payment reference.</p>
+          <p data-en="Simulate a bank transfer for your premium." data-st="Leka phetisetso ea banka bakeng sa tefo ea hao.">Simulate a bank transfer for your premium.</p>
+          <button class="payment-start" type="button" data-payment-method="Bank transfer (EFT)" data-method-st="Phetisetso ea banka (EFT)" data-en="Continue with EFT" data-st="Tsoela pele ka EFT">Continue with EFT</button>
         </details>
         <details class="payment-method">
           <summary><span class="payment-method-icon mobile-money-icon" aria-hidden="true">M</span><span class="payment-method-copy"><strong>M-Pesa</strong><small data-en="Pay with mobile money" data-st="Lefa ka chelete ea mohala">Pay with mobile money</small></span><span class="payment-arrow" aria-hidden="true">⌄</span></summary>
-          <p data-en="Contact Naledi for the M-Pesa payment number and reference before sending your premium." data-st="Ikopanye le Naledi ho fumana nomoro ea tefo ea M-Pesa le sesupo pele u romela tefo ea hao.">Contact Naledi for the M-Pesa payment number and reference before sending your premium.</p>
+          <p data-en="Simulate a mobile money payment with M-Pesa." data-st="Leka tefo ea chelete ea mohala ka M-Pesa.">Simulate a mobile money payment with M-Pesa.</p>
+          <button class="payment-start" type="button" data-payment-method="M-Pesa" data-method-st="M-Pesa" data-en="Continue with M-Pesa" data-st="Tsoela pele ka M-Pesa">Continue with M-Pesa</button>
         </details>
         <details class="payment-method">
           <summary><span class="payment-method-icon mobile-money-icon" aria-hidden="true">E</span><span class="payment-method-copy"><strong>EcoCash</strong><small data-en="Pay with mobile money" data-st="Lefa ka chelete ea mohala">Pay with mobile money</small></span><span class="payment-arrow" aria-hidden="true">⌄</span></summary>
-          <p data-en="Contact Naledi for the EcoCash payment number and reference before sending your premium." data-st="Ikopanye le Naledi ho fumana nomoro ea tefo ea EcoCash le sesupo pele u romela tefo ea hao.">Contact Naledi for the EcoCash payment number and reference before sending your premium.</p>
+          <p data-en="Simulate a mobile money payment with EcoCash." data-st="Leka tefo ea chelete ea mohala ka EcoCash.">Simulate a mobile money payment with EcoCash.</p>
+          <button class="payment-start" type="button" data-payment-method="EcoCash" data-method-st="EcoCash" data-en="Continue with EcoCash" data-st="Tsoela pele ka EcoCash">Continue with EcoCash</button>
         </details>
       </div>
-      <a class="payments-help" href="tel:80040410" data-en="Contact Naledi about payments ↗" data-st="Ikopanye le Naledi ka litefelo ↗">Contact Naledi about payments ↗</a>
+      <div class="payment-last" id="payment-last" hidden role="status"><strong data-en="Latest demo receipt" data-st="Risiti ea morao ea mohlala">Latest demo receipt</strong><span id="payment-last-reference"></span></div>
+      <dialog class="payment-dialog" id="payment-dialog" aria-labelledby="payment-dialog-label">
+        <button class="payment-close" type="button" data-payment-close data-en="Close" data-st="Koala">Close</button>
+        <p class="section-kicker" id="payment-dialog-label" data-en="DEMO PAYMENT" data-st="TEFO EA MOHLALA">DEMO PAYMENT</p>
+        <div data-payment-review>
+          <h2 id="payment-dialog-title" data-en="Review payment" data-st="Hlahloba tefo">Review payment</h2>
+          <p data-en="Confirm the details to simulate this payment. No money will move." data-st="Netefatsa lintlha ho leka tefo ena. Ha ho chelete e tla tloha.">Confirm the details to simulate this payment. No money will move.</p>
+          <dl class="payment-review-list"><div><dt data-en="Policy" data-st="Pholisi">Policy</dt><dd>NMC 123456</dd></div><div><dt data-en="Method" data-st="Mokhoa">Method</dt><dd data-payment-method-name></dd></div><div><dt data-en="Amount" data-st="Chelete">Amount</dt><dd>M 130</dd></div></dl>
+          <button class="payment-confirm" type="button" data-payment-confirm data-en="Confirm demo payment" data-st="Netefatsa tefo ea mohlala">Confirm demo payment</button>
+        </div>
+        <div data-payment-receipt hidden>
+          <h2 data-en="Payment simulated" data-st="Tefo ea mohlala e phethiloe">Payment simulated</h2>
+          <p data-en="Your demo receipt is ready. No money was transferred." data-st="Risiti ea mohlala e lokile. Ha ho chelete e fetisitsoeng.">Your demo receipt is ready. No money was transferred.</p>
+          <dl class="payment-review-list"><div><dt data-en="Receipt" data-st="Risiti">Receipt</dt><dd data-receipt-reference></dd></div><div><dt data-en="Method" data-st="Mokhoa">Method</dt><dd data-receipt-method></dd></div><div><dt data-en="Amount" data-st="Chelete">Amount</dt><dd>M 130</dd></div></dl>
+          <button class="payment-confirm" type="button" data-payment-close data-en="Done" data-st="Qetile">Done</button>
+        </div>
+      </dialog>
     </section>
 
     <section class="family-card" aria-labelledby="family-title"><div class="dashboard-heading"><div><p class="section-kicker" data-en="COVERED FAMILY" data-st="LELAPA LE SIRELELETSOENG">COVERED FAMILY</p><h2 id="family-title" data-en="Family members" data-st="Litho tsa lelapa">Family members</h2></div><span class="member-count" data-en="4 covered members" data-st="Litho tse 4 tse sirelelitsoeng">4 covered members</span></div><div class="family-list"><div class="family-row"><span class="family-avatar">MM</span><span class="family-role"><strong>Mpho Mokoena</strong><small data-en="Main member" data-st="Monga pholisi">Main member</small></span><span class="family-tag" data-en="Policyholder" data-st="Monga pholisi">Policyholder</span></div><div class="family-row"><span class="family-avatar avatar-lilac">TM</span><span class="family-role"><strong>Thabo Mokoena</strong><small data-en="Spouse" data-st="Molekane">Spouse</small></span><span class="family-tag" data-en="Covered" data-st="O sirelelitsoe">Covered</span></div><div class="family-row"><span class="family-avatar avatar-lime">KM</span><span class="family-role"><strong>Kabelo Mokoena</strong><small data-en="Son" data-st="Mora">Son</small></span><span class="family-tag" data-en="Covered" data-st="O sirelelitsoe">Covered</span></div><div class="family-row"><span class="family-avatar avatar-peach">LM</span><span class="family-role"><strong>Lesedi Mokoena</strong><small data-en="Daughter" data-st="Morali">Daughter</small></span><span class="family-tag" data-en="Covered" data-st="O sirelelitsoe">Covered</span></div></div></section>
@@ -54,6 +74,7 @@
     <footer class="member-footer"><span data-en="Need help with your plan?" data-st="U hloka thuso ka leano la hao?">Need help with your plan?</span><a href="tel:80040410" data-en="Toll free: 800 40 410" data-st="Mahala: 800 40 410">Toll free: 800 40 410</a><a href="https://wa.me/26659468887">WhatsApp: +266 5946 8887</a><span>© 2026 Naledi Funeral Planners</span></footer>
   </main>
   <script src="static/language.js"></script>
+  <script src="static/payments.js"></script>
   <script src="static/member.js"></script>
 </body>
 </html>

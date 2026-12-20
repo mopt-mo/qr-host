@@ -22,3 +22,20 @@
 @media(max-width:680px){.payments-card{padding:17px}.payment-methods{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.payment-arrow{transition:none}}
 .mobile-money-icon{background:#e6f3eb;color:#286446}
+.payment-start,.payment-confirm{border:0;background:#34458f;color:#fff;font:700 12px var(--body);cursor:pointer;padding:10px 14px}
+.payment-start{margin:0 12px 12px}
+.payment-start:hover,.payment-confirm:hover{background:#273676}
+.payment-start:focus-visible,.payment-confirm:focus-visible,.payment-close:focus-visible{outline:2px solid #4555a3;outline-offset:3px}
+.payment-dialog{border:1px solid #dce1eb;background:#fff;color:#14213a;width:min(420px,calc(100% - 32px));padding:24px;box-shadow:0 16px 50px #14213a33}
+.payment-dialog::backdrop{background:#14213a80}
+.payment-close{float:right;border:0;background:transparent;color:#4555a3;font:700 11px var(--body);cursor:pointer;padding:4px}
+.payment-dialog h2{font:700 24px var(--display);letter-spacing:-.04em;margin:10px 0}
+.payment-dialog p:not(.section-kicker){font-size:13px;line-height:1.6;color:#4e5970}
+.payment-review-list{margin:18px 0}
+.payment-review-list div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #e2e5ed;padding:10px 0;font-size:13px}
+.payment-review-list dt{color:#657089}
+.payment-review-list dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+.payment-last{margin-top:14px;padding:12px;background:#e8f3ec;color:#286446;font-size:12px}
+.payment-last strong,.payment-last span{display:block}
+.payment-last span{margin-top:4px}
+.payment-last[hidden],.payment-dialog [hidden]{display:none}
